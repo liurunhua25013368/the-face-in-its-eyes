@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+faceproject/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Raw private image data
+data/
+
+# Do not upload generated face images or duplicated project folders
+outputs/processed/
+outputs/project/
+outputs/interactive_latent/
+outputs/videos/
+
+# Do not upload trained models
+*.pth
+*.pt
+*.h5
+*.keras
+
+# Do not upload videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# DeepFace / TensorFlow cache
+.keras/
+.deepface/

@@ -1,0 +1,11 @@
+id,makeup_file,ai_file,real_file,makeup_ai_verified,makeup_ai_distance,makeup_ai_threshold,makeup_real_verified,makeup_real_distance,makeup_real_threshold,ai_real_verified,ai_real_distance,ai_real_threshold
+1,makeup_01.jpg,ai_01.jpg,real_01.jpg,True,0.146818,0.4,True,0.233859,0.4,True,0.121021,0.4
+2,makeup_02.jpg,ai_02.jpg,real_02.jpg,True,0.334328,0.4,True,0.260916,0.4,True,0.198045,0.4
+3,makeup_03.jpg,ai_03.jpg,real_03.jpg,True,0.197804,0.4,False,0.441928,0.4,True,0.189065,0.4
+4,makeup_04.jpg,ai_04.jpg,real_04.jpg,True,0.280752,0.4,True,0.095774,0.4,True,0.167258,0.4
+5,makeup_05.jpg,ai_05.jpg,real_05.jpg,True,0.167526,0.4,True,0.333405,0.4,True,0.240053,0.4
+6,makeup_06.jpg,ai_06.jpg,real_06.jpg,True,0.090796,0.4,True,0.207203,0.4,True,0.144299,0.4
+7,makeup_07.jpg,ai_07.jpg,real_07.jpg,True,0.381595,0.4,True,0.13509,0.4,True,0.30372,0.4
+8,makeup_08.jpg,ai_08.jpg,real_08.jpg,True,0.163454,0.4,True,0.256841,0.4,True,0.328184,0.4
+9,makeup_09.jpg,ai_09.jpg,real_09.jpg,True,0.301747,0.4,True,0.391201,0.4,True,0.155163,0.4
+10,makeup_10.jpg,ai_10.jpg,real_10.jpg,True,0.154064,0.4,False,0.412892,0.4,True,0.292724,0.4

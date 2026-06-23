@@ -1,0 +1,4 @@
+image,file,distance_from_reference
+average_makeup,average_makeup_aligned.jpg,0.301725449975483
+average_ai_bare,average_ai_bare_aligned.jpg,0.1265872920141411
+average_real_bare,average_real_bare_aligned.jpg,0.16205873266968374

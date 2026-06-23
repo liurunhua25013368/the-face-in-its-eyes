@@ -1,0 +1,4 @@
+comparison,ssim
+average_makeup vs average_ai_bare,0.7545507074910667
+average_ai_bare vs average_real_bare,0.7784650080680261
+average_makeup vs average_real_bare,0.8334581494183775
